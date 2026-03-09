@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh)",
+      "Bash(bash)",
+      "Bash(apt-get list --installed)",
+      "Bash(apt-cache show nodejs)",
+      "Bash(wget --version)",
+      "Bash(wget -qO- https://deb.nodesource.com/setup_18.x)",
+      "Bash(bash -)",
+      "Bash(sudo -n true)"
+    ]
+  }
+}
